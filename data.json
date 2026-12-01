@@ -1,0 +1,139 @@
+{
+ "admin": {
+  "u": "admin",
+  "h": ""
+ },
+ "cats": [
+  {
+   "n": "Maintenance"
+  },
+  {
+   "n": "Rider Solutions"
+  },
+  {
+   "n": "Gear & Reviews"
+  }
+ ],
+ "pages": [],
+ "site": {
+  "title": "Imam Cycle Store",
+  "tagline": "Official Cycling Journal",
+  "logo": "",
+  "a": "#10b981",
+  "d": "#0f172a",
+  "bg": "#f8fafc",
+  "fb": "#0f172a",
+  "font": "Inter",
+  "lay": "original",
+  "hdr": "left",
+  "icon": "bike",
+  "badge": "Journal",
+  "hero": {
+   "on": true,
+   "kicker": "IMAM CYCLE STORE • RIDER KNOWLEDGE HUB",
+   "title": "Built for Cyclists Who Love to Ride & Wrench.",
+   "sub": "Step-by-step bicycle maintenance tutorials, component reviews, video breakdowns, and real-world troubleshooting stories from riders across Bangladesh.",
+   "b1": "Read Latest Guides",
+   "l1": "#/feed",
+   "b2": "Visit Store",
+   "l2": "https://imamcyclestore.com",
+   "stitle": "Latest Articles & Video Guides",
+   "ssub": "Verified store tutorials and community-tested mechanical fixes"
+  },
+  "cta": {
+   "on": true,
+   "text": "সাইকেল বা যন্ত্রাংশ নিয়ে প্রশ্ন আছে? আমাদের সাথে সরাসরি কথা বলুন।",
+   "btn": "WhatsApp-এ মেসেজ করুন",
+   "link": "https://wa.me/8801700000000"
+  },
+  "tick": {
+   "on": true,
+   "speed": 30,
+   "text": "🚴 Imam Cycle Store-এ স্বাগতম  •  নতুন সাইকেল ও যন্ত্রাংশে বিশেষ অফার  •  বিস্তারিত জানতে স্টোর ভিজিট করুন"
+  },
+  "pop": {
+   "on": false,
+   "title": "",
+   "text": "",
+   "img": "",
+   "video": "",
+   "link": "",
+   "linkText": "বিস্তারিত দেখুন"
+  },
+  "menu": [
+   {
+    "t": "Home",
+    "u": "#/"
+   },
+   {
+    "t": "Shop Cycles",
+    "u": "https://imamcyclestore.com"
+   }
+  ],
+  "banners": [],
+  "soc": [
+   {
+    "n": "Facebook",
+    "u": "https://facebook.com"
+   },
+   {
+    "n": "YouTube",
+    "u": "https://youtube.com"
+   },
+   {
+    "n": "Instagram",
+    "u": "https://instagram.com"
+   },
+   {
+    "n": "WhatsApp",
+    "u": "https://wa.me/8801700000000"
+   }
+  ],
+  "foot": {
+   "about": "বাংলাদেশের বিশ্বস্ত সাইকেল শপ: প্রিমিয়াম সাইকেল, অরিজিনাল যন্ত্রাংশ ও ওয়ার্কশপ গাইড।",
+   "copy": "© 2026 Imam Cycle Store",
+   "cols": [
+    {
+     "t": "Quick Links",
+     "l": [
+      {
+       "t": "All Guides",
+       "u": "#/"
+      },
+      {
+       "t": "Shop Online",
+       "u": "https://imamcyclestore.com"
+      }
+     ]
+    },
+    {
+     "t": "Store & Support",
+     "l": [
+      {
+       "t": "Dhaka, Bangladesh",
+       "u": ""
+      },
+      {
+       "t": "+880 1700-000000",
+       "u": "tel:+8801700000000"
+      },
+      {
+       "t": "support@imamcyclestore.com",
+       "u": "mailto:support@imamcyclestore.com"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "posts": [
+  {
+   "id": "p1",
+   "title": "৫ মিনিটে রিয়ার ডিরেইলার টিউন করুন",
+   "cat": "Maintenance",
+   "img": "https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?auto=format&fit=crop&w=1200&q=80",
+   "date": "2026-11-28",
+   "body": "গিয়ার স্কিপ করলে আগে কেবল টেনশন দেখুন।\n\n## ধাপ ১\nচেইন সবচেয়ে ছোট কগে নিন।\n\n[img: https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?auto=format&fit=crop&w=1200&q=80 | কগ অ্যালাইনমেন্ট চেক]\n\n[video: https://www.youtube.com/watch?v=UkZxPIZ1ngY]\n\n**টিপ:** বারেল অ্যাডজাস্টার আধা পাক করে ঘুরান।"
+  }
+ ]
+}
