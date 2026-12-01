@@ -1,7 +1,7 @@
 {
  "admin": {
-  "u": "admin",
-  "h": ""
+  "u": "ICSBlog@16",
+  "h": "5f2cb3207cbd89881c470deb3251d3f9cdc6b7f8ded54fc094ba6f2afec1a84b"
  },
  "cats": [
   {
@@ -52,10 +52,10 @@
    "text": "🚴 Imam Cycle Store-এ স্বাগতম  •  নতুন সাইকেল ও যন্ত্রাংশে বিশেষ অফার  •  বিস্তারিত জানতে স্টোর ভিজিট করুন"
   },
   "pop": {
-   "on": false,
-   "title": "",
+   "on": true,
+   "title": "EID ",
    "text": "",
-   "img": "",
+   "img": "https://imamcyclestore.com/storage/v1/render/image/public/products/da0fec65-a516-47ff-9aea-87c5c30d5408/media/1794059676342-2paxtmguag1.jpeg?width=1200&height=380&quality=82&resize=cover",
    "video": "",
    "link": "",
    "linkText": "বিস্তারিত দেখুন"
